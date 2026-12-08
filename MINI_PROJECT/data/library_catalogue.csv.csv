@@ -1,0 +1,101 @@
+book_id,title,author,subject,level,copies_available,shelf
+BK001,"Python Programming: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Python,Advanced,3,B-08
+BK002,"Java Programming: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Java,Advanced,0,E-14
+BK003,"Database Systems: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),DBMS,Beginner,2,B-17
+BK004,"Discrete Mathematics: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Mathematics,Advanced,2,E-14
+BK005,"Algorithms and Data Structures: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),Data Structures,Advanced,3,A-06
+BK006,"OS Concepts: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),Operating Systems,Intermediate,1,B-11
+BK007,"Python Programming: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Python,Intermediate,0,C-12
+BK008,"Engineering Mathematics: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Mathematics,Beginner,6,E-04
+BK009,"Operating Systems: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Operating Systems,Advanced,3,E-12
+BK010,"Discrete Mathematics: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),Mathematics,Advanced,0,A-08
+BK011,"Artificial Intelligence: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,0,D-09
+BK012,"JavaScript Essentials: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Web Development,Intermediate,1,C-12
+BK013,"Problem Solving with Algorithms: Intermediate Guide, Volume 3",Academic Editorial Team (synthetic demo record),Data Structures,Intermediate,0,E-06
+BK014,"Basic Electronic Circuits: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Electronics,Beginner,6,D-09
+BK015,"Basic Electronic Circuits: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),Electronics,Advanced,4,A-08
+BK016,"Relational Database Design: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),DBMS,Intermediate,3,A-07
+BK017,"Linear Algebra: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Mathematics,Intermediate,2,D-13
+BK018,"HTML and CSS: Intermediate Guide, Volume 3",Academic Editorial Team (synthetic demo record),Web Development,Intermediate,1,B-18
+BK019,"Microprocessors: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Electronics,Advanced,5,E-13
+BK020,"Computer Networks: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Computer Networks,Beginner,6,A-02
+BK021,"Python for Beginners: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Python,Advanced,1,D-20
+BK022,"Python Data Analysis: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Python,Intermediate,6,E-09
+BK023,"Digital Electronics: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Electronics,Advanced,0,E-09
+BK024,"Computer Networks: Intermediate Guide, Volume 4",Academic Editorial Team (synthetic demo record),Computer Networks,Intermediate,5,B-15
+BK025,"Relational Database Design: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),DBMS,Advanced,1,E-04
+BK026,"Introduction to Intelligent Systems: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Advanced,2,B-12
+BK027,"Java Programming: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Java,Advanced,4,D-01
+BK028,"Python Problem Solving: Intermediate Guide, Volume 3",Academic Editorial Team (synthetic demo record),Python,Intermediate,2,A-08
+BK029,"Discrete Mathematics: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Mathematics,Beginner,6,A-18
+BK030,"Object-Oriented Java: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),Java,Advanced,6,E-06
+BK031,"Introduction to Intelligent Systems: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Advanced,5,B-18
+BK032,"Problem Solving with Algorithms: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Data Structures,Intermediate,5,C-15
+BK033,"Embedded Systems: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Electronics,Beginner,2,B-03
+BK034,"Computer Networks: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Computer Networks,Advanced,2,E-08
+BK035,"Database Systems: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),DBMS,Advanced,0,B-03
+BK036,"Relational Database Design: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),DBMS,Beginner,2,C-16
+BK037,"Problem Solving with Algorithms: Beginner Guide, Volume 2",Academic Editorial Team (synthetic demo record),Data Structures,Beginner,6,B-16
+BK038,"Operating Systems: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Operating Systems,Beginner,0,D-12
+BK039,"OS Concepts: Intermediate Guide, Volume 4",Academic Editorial Team (synthetic demo record),Operating Systems,Intermediate,0,A-02
+BK040,"Introduction to System Software: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),Operating Systems,Intermediate,0,B-07
+BK041,"Problem Solving with Algorithms: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),Data Structures,Intermediate,1,D-06
+BK042,"AI Fundamentals: Beginner Guide, Volume 2",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,0,D-18
+BK043,"Python Programming: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Python,Advanced,0,A-08
+BK044,"Java Application Development: Intermediate Guide, Volume 4",Academic Editorial Team (synthetic demo record),Java,Intermediate,6,B-13
+BK045,"SQL Fundamentals: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),DBMS,Intermediate,0,D-09
+BK046,"Web Development Fundamentals: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),Web Development,Intermediate,6,B-07
+BK047,"Artificial Intelligence: Beginner Guide, Volume 2",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,0,C-02
+BK048,"Database Management: Intermediate Guide, Volume 3",Academic Editorial Team (synthetic demo record),DBMS,Intermediate,1,A-17
+BK049,"Python for Beginners: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Python,Beginner,0,B-13
+BK050,"Python for Beginners: Advanced Guide, Volume 5",Academic Editorial Team (synthetic demo record),Python,Advanced,0,E-03
+BK051,"Introduction to System Software: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Operating Systems,Advanced,4,C-07
+BK052,"Computer Networks: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Computer Networks,Intermediate,5,B-10
+BK053,"Web Development Fundamentals: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Web Development,Beginner,0,D-20
+BK054,"Discrete Mathematics: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Mathematics,Beginner,2,E-09
+BK055,"Java Fundamentals: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Java,Beginner,2,C-10
+BK056,"Java Application Development: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Java,Advanced,3,E-17
+BK057,"Database Management: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),DBMS,Intermediate,0,B-09
+BK058,"Python Programming: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Python,Advanced,1,C-10
+BK059,"Discrete Mathematics: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Mathematics,Advanced,4,B-09
+BK060,"Embedded Systems: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),Electronics,Intermediate,0,A-14
+BK061,"Artificial Intelligence: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,4,B-09
+BK062,"Java Application Development: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Java,Advanced,5,E-01
+BK063,"Python Programming: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Python,Advanced,1,E-02
+BK064,"Data Communication: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Computer Networks,Advanced,1,D-05
+BK065,"Relational Database Design: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),DBMS,Intermediate,0,C-07
+BK066,"Problem Solving with Algorithms: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),Data Structures,Beginner,4,E-14
+BK067,"Linear Algebra: Beginner Guide, Volume 2",Academic Editorial Team (synthetic demo record),Mathematics,Beginner,2,B-06
+BK068,"Operating Systems: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Operating Systems,Beginner,4,D-08
+BK069,"Artificial Intelligence: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Advanced,0,D-02
+BK070,"HTML and CSS: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Web Development,Beginner,6,C-10
+BK071,"Data Structures: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),Data Structures,Beginner,2,D-11
+BK072,"Artificial Intelligence: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Intermediate,4,E-13
+BK073,"Microprocessors: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Electronics,Beginner,0,C-06
+BK074,"Engineering Mathematics: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Mathematics,Beginner,0,E-14
+BK075,"Data Communication: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),Computer Networks,Intermediate,5,E-17
+BK076,"Python Data Analysis: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Python,Advanced,2,C-02
+BK077,"Operating Systems: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Operating Systems,Advanced,2,C-14
+BK078,"Python Problem Solving: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Python,Advanced,4,A-10
+BK079,"Microprocessors: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Electronics,Advanced,5,C-13
+BK080,"Introduction to Intelligent Systems: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,2,D-13
+BK081,"Java Fundamentals: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),Java,Intermediate,0,C-10
+BK082,"Algorithms and Data Structures: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Data Structures,Advanced,4,D-15
+BK083,"JavaScript Essentials: Beginner Guide, Volume 3",Academic Editorial Team (synthetic demo record),Web Development,Beginner,6,B-03
+BK084,"Introduction to Intelligent Systems: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Advanced,4,A-08
+BK085,"Artificial Intelligence: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Artificial Intelligence,Beginner,1,A-02
+BK086,"Algorithms and Data Structures: Advanced Guide, Volume 1",Academic Editorial Team (synthetic demo record),Data Structures,Advanced,0,D-14
+BK087,"Discrete Mathematics: Advanced Guide, Volume 2",Academic Editorial Team (synthetic demo record),Mathematics,Advanced,5,D-13
+BK088,"Data Structures: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Data Structures,Advanced,0,A-14
+BK089,"Data Structures: Advanced Guide, Volume 4",Academic Editorial Team (synthetic demo record),Data Structures,Advanced,6,A-18
+BK090,"Data Structures: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),Data Structures,Intermediate,1,D-17
+BK091,"Microprocessors: Intermediate Guide, Volume 1",Academic Editorial Team (synthetic demo record),Electronics,Intermediate,5,E-15
+BK092,"Java Application Development: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Java,Intermediate,3,B-09
+BK093,"Embedded Systems: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Electronics,Advanced,2,C-15
+BK094,"Python Problem Solving: Beginner Guide, Volume 4",Academic Editorial Team (synthetic demo record),Python,Beginner,3,C-11
+BK095,"Digital Electronics: Beginner Guide, Volume 5",Academic Editorial Team (synthetic demo record),Electronics,Beginner,1,B-13
+BK096,"Object-Oriented Java: Beginner Guide, Volume 1",Academic Editorial Team (synthetic demo record),Java,Beginner,5,D-11
+BK097,"Embedded Systems: Intermediate Guide, Volume 2",Academic Editorial Team (synthetic demo record),Electronics,Intermediate,0,B-14
+BK098,"Introduction to System Software: Advanced Guide, Volume 3",Academic Editorial Team (synthetic demo record),Operating Systems,Advanced,0,E-13
+BK099,"HTML and CSS: Intermediate Guide, Volume 4",Academic Editorial Team (synthetic demo record),Web Development,Intermediate,3,D-14
+BK100,"Basic Electronic Circuits: Intermediate Guide, Volume 5",Academic Editorial Team (synthetic demo record),Electronics,Intermediate,2,C-14
